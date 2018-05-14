@@ -13,6 +13,9 @@ Modding
 
 Tips for new users (stuff that is not obvious to new users and is often explained by players within the game).
 
+an example of a scenario xml file should be added at
+https://zetaglest.github.io/docs/scenarios.html. the format can be similar to https://zetaglest.github.io/docs/unit_xml.html
+
 ## source repo
 
 https://github.com/ZetaGlest/zetaglest-source
